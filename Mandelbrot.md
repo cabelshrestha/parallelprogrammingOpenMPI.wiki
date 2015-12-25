@@ -1,11 +1,15 @@
-### Mandelbrot
 Program to calculate mandelbrot set and plot its fractal to a .ppm image file. This package contains both sequential and parallel implementations. Three types of parallel implementations are done to compare speed-upp.
 
-* Blocking: using blocking API MPI_Send and MPI_Recv.
-* Non-blocking: using non-blocking API MPI_Iprobe.
-* Workerfarm: Extending non-blocking implementation to use worker-farm method. Essentailly, data calculation (task) is dividen into small chunks. Each worker(slave process), after done with its first assigned chunk, gets more chunks to work on until calculation is complete. This method makes use of the speed of the faster workers to get the calculation done sooner.
+### Blocking 
+Parallel program using blocking API calls to MPI_Send and MPI_Recv.
 
-#### Compiling and Running
+### Non-blocking
+Extending blocking implementation to use non-blocking API call to MPI_Iprobe.
+
+### Workerfarm
+Extending non-blocking implementation to use worker-farm method. Essentailly, data calculation (task) is dividen into small chunks. Each worker(slave process), after done with its first assigned chunk, gets more chunks to work on until calculation is complete. This method makes use of the speed of the faster workers to get the calculation done sooner.
+
+### Compiling and Running
 * Sequential
 ```
 gcc MandelBrot-sequential.c -o seq
