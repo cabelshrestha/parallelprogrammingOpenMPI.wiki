@@ -29,7 +29,7 @@ mpirun -np <# of processes> ./blocking <width> <height> <real-min>
 
 e.g
 mpirun -np 10 ./blocking 1024 768 -0.7801785714285 -0.7676785714285 -0.1279296875 
--0.1181640625 maps/grey.map frac.ppm
+-0.1181640625 maps/landscap.map frac.ppm
 ```
 
 
