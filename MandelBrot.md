@@ -1,11 +1,3 @@
-# Parallel Programming with Open MPI
-Parallel Programming in C using Open MPI (Message Passing Interface).
-
-## Reference
-http://www.open-mpi.org/
-
-## Package Details
-
 ### Mandelbrot
 Program to calculate mandelbrot set and plot its fractal to a .ppm image file. This package contains both sequential and parallel implementations. Three types of parallel implementations are done to compare speed-upp.
 
@@ -34,8 +26,6 @@ mpirun -np 10 ./blocking 1024 768 -0.7801785714285 -0.7676785714285 -0.127929687
 maps/grey.map frac.ppm
 ```
 
-### Vibrating String
-Plotting a time-dependent motion of a simple vibrating string by calculating its hyperbolic partial differential equation.
 
 
 
