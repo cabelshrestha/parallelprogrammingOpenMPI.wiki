@@ -9,21 +9,23 @@ Program to calculate mandelbrot set and plot its fractal to a .ppm image file. T
 * Sequential
 ```
 gcc MandelBrot-sequential.c -o seq
-./seq <width> <height> <real-min> <real-max> <image-min> <image-max> <map-file> <output-file>
+./seq <width> <height> <real-min> <real-max> <image-min> <image-max> 
+<map-file> <output-file>
 
 e.g
-./seq 1024 768 -0.7801785714285 -0.7676785714285 -0.1279296875 -0.1181640625 maps/grey.map frac.ppm
+./seq 1024 768 -0.7801785714285 -0.7676785714285 -0.1279296875 -0.1181640625 
+maps/grey.map frac.ppm
 ```
 
 * Parallel
 ```
 mpicc ParallelMandelbrot-blocking.c -o blocking
-mpirun -np <# of processes> ./blocking <width> <height> <real-min> <real-max> <image-min> 
-<image-max> <map-file> <output-file>
+mpirun -np <# of processes> ./blocking <width> <height> <real-min> 
+<real-max> <image-min> <image-max> <map-file> <output-file>
 
 e.g
-mpirun -np 10 ./blocking 1024 768 -0.7801785714285 -0.7676785714285 -0.1279296875 -0.1181640625 
-maps/grey.map frac.ppm
+mpirun -np 10 ./blocking 1024 768 -0.7801785714285 -0.7676785714285 -0.1279296875 
+-0.1181640625 maps/grey.map frac.ppm
 ```
 
 
